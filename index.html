@@ -24,12 +24,13 @@
 <header id="home">
   <h2>I am Bhanupriya Konar</h2>
   <h3>ARTIFICIAL INTELLIGENCE & DATA SCIENCE STUDENT</h3>
- 
+
   <p>About me:</p>
-  <p>          I am an Artificial Intelligence and Data Science student with a strong interest in technology, problem-solving, and data-driven concepts.</p>
-  <p>          I am a curious and motivated learner who enjoys exploring new technologies and continuously improving my skills.</p>
-  <p>          I aim to apply my knowledge to real-world problems and grow into a skilled professional in the field.</p>
-  <p>          I enjoy explaining and presenting ideas in a clear and engaging way</p>
+  <p>I am an Artificial Intelligence and Data Science student with a strong interest in technology, problem-solving, and data-driven concepts.</p>
+  <p>I am a curious and motivated learner who enjoys exploring new technologies and continuously improving my skills.</p>
+  <p>I aim to apply my knowledge to real-world problems and grow into a skilled professional in the field.</p>
+  <p>I enjoy explaining and presenting ideas in a clear and engaging way.</p>
+
   <button onclick="showSection('skills')">Explore Me</button>
 </header>
 
@@ -41,6 +42,8 @@
   <button onclick="showSection('interests')">Interests</button>
   <button onclick="showSection('goals')">Goals</button>
   <button onclick="showSection('extra')">Extracurriculars</button>
+  <button onclick="showSection('marksheets')">Marksheets</button>
+  <button onclick="showSection('certificates')">Certificates</button>
 </section>
 
 <!-- CONTENT BOX -->
@@ -49,10 +52,9 @@
   <div id="skills" class="box active">
     <h2>Skills</h2>
     <p>Basic programming & tech adaptability (Java, AutoCAD, Python, C Programming)</p>
-    <p>Public speaking / anchoring ability</p> 
-    <p>Creative expression through Drawing</p> 
-    <p>Presentation & explanation skills</p> 
-
+    <p>Public speaking / anchoring ability</p>
+    <p>Creative expression through Drawing</p>
+    <p>Presentation & explanation skills</p>
   </div>
 
   <div id="learning" class="box">
@@ -75,7 +77,7 @@
     <p>Creative Projects</p>
     <p>Problem Solving & Logical Thinking</p>
     <p>Public Speaking & Anchoring</p>
-    <p>Sketching & Visual Creativity </p>
+    <p>Sketching & Visual Creativity</p>
   </div>
 
   <div id="goals" class="box">
@@ -88,7 +90,29 @@
     <p>Event Anchoring & Stage Management</p>
     <p>Creative Art & Sketching</p>
     <p>Public Speaking & Presentation Delivery</p>
-    <p>Active Involvement in College Activities & Team Coordination </p>
+    <p>Active Involvement in College Activities & Team Coordination</p>
+  </div>
+
+  <!-- MARKSHEETS -->
+  <div id="marksheets" class="box">
+    <h2>Marksheets</h2>
+
+    <p><a href="10th.pdf" target="_blank">10th Marksheet</a></p>
+
+    <p><a href="12th.pdf" target="_blank">12th Marksheet</a></p>
+
+    <p><a href="cet.pdf" target="_blank">CET Scorecard</a></p>
+
+    <p><a href="sem1.pdf" target="_blank">1st Semester Marksheet</a></p>
+  </div>
+
+  <!-- CERTIFICATES -->
+  <div id="certificates" class="box">
+    <h2>Certificates</h2>
+
+    <p><a href="matlab.pdf" target="_blank">MATLAB Certificate</a></p>
+
+    <p><a href="cprogramming.pdf" target="_blank">C Programming Certificate</a></p>
   </div>
 
 </section>
@@ -96,15 +120,19 @@
 <!-- PROJECTS -->
 <section class="projects">
   <h2>Projects</h2>
+
   <div class="cards">
+
     <div class="card">
       <h3>ATM System</h3>
       <p>Java-based banking simulation</p>
     </div>
+
     <div class="card">
       <h3>Digital Receipt Generator</h3>
       <p>Java-based digital receipt generation</p>
     </div>
+
   </div>
 </section>
 
@@ -113,14 +141,18 @@
 
   <div class="links">
     <a href="https://github.com/konarbhanupriya" target="_blank">GitHub</a>
+
     <a href="https://www.linkedin.com/in/bhanupriya-konar-9585aa374/" target="_blank">LinkedIn</a>
   </div>
+
 </section>
 
 <script>
 function showSection(sectionId) {
   let boxes = document.querySelectorAll('.box');
+
   boxes.forEach(box => box.classList.remove('active'));
+
   document.getElementById(sectionId).classList.add('active');
 }
 </script>

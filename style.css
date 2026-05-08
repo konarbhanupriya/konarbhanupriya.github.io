@@ -18,6 +18,7 @@ nav {
   background: #020617;
   position: sticky;
   top: 0;
+  z-index: 1000;
 }
 
 .logo {
@@ -46,13 +47,30 @@ header {
   background: linear-gradient(135deg, #ff4d6d, #6c63ff);
 }
 
+header h2 {
+  font-size: 40px;
+}
+
+header h3 {
+  margin: 15px 0;
+}
+
+header p {
+  margin: 10px 0;
+}
+
 header button {
   margin-top: 20px;
-  padding: 10px 25px;
+  padding: 12px 28px;
   border: none;
-  border-radius: 20px;
+  border-radius: 25px;
   background: white;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  transform: scale(1.05);
 }
 
 /* BUTTONS */
@@ -63,8 +81,8 @@ header button {
 
 .buttons button {
   margin: 10px;
-  padding: 10px 20px;
-  border-radius: 20px;
+  padding: 12px 22px;
+  border-radius: 25px;
   border: none;
   background: #ff4d6d;
   color: white;
@@ -74,6 +92,7 @@ header button {
 
 .buttons button:hover {
   background: #6c63ff;
+  transform: translateY(-3px);
 }
 
 /* CONTENT BOX */
@@ -86,12 +105,27 @@ header button {
   display: none;
   background: #1e293b;
   padding: 30px;
-  border-radius: 10px;
+  border-radius: 12px;
   animation: fadeIn 0.5s;
 }
 
 .box.active {
   display: block;
+}
+
+.box p {
+  margin: 10px 0;
+}
+
+/* PDF LINKS */
+.box a {
+  color: #ff4d6d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.box a:hover {
+  color: #6c63ff;
 }
 
 /* PROJECTS */
@@ -104,13 +138,14 @@ header button {
   display: flex;
   justify-content: center;
   gap: 20px;
+  flex-wrap: wrap;
 }
 
 .card {
   background: #1e293b;
   padding: 20px;
-  border-radius: 10px;
-  width: 200px;
+  border-radius: 12px;
+  width: 220px;
   transition: 0.3s;
 }
 
@@ -119,14 +154,20 @@ header button {
 }
 
 /* CONTACT */
+#contact {
+  text-align: center;
+  padding: 40px;
+}
+
 .links a {
   display: inline-block;
   margin: 10px;
-  padding: 10px 20px;
+  padding: 12px 22px;
   background: #ff4d6d;
-  border-radius: 20px;
+  border-radius: 25px;
   text-decoration: none;
   color: white;
+  transition: 0.3s;
 }
 
 .links a:hover {
@@ -135,6 +176,13 @@ header button {
 
 /* ANIMATION */
 @keyframes fadeIn {
-  from {opacity: 0;}
-  to {opacity: 1;}
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
